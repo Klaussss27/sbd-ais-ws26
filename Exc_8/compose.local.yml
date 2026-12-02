@@ -1,0 +1,9 @@
+﻿services:
+  kafka:
+    container_name: exc8-kafka
+  kafka-ui:
+    container_name: exc8-kafka-ui
+  spark:
+    container_name: exc8-spark
+    volumes:
+      - ./solution:/home/jovyan/solution
