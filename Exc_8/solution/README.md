@@ -1,4 +1,4 @@
-﻿# Exercise 8 — Alert early, correct later
+# Exercise 8 — Alert early, correct later
 
 ## My choice
 
@@ -25,6 +25,3 @@ With option B, the check processed 260,000 records, including 13,014 late record
 
 Both targets were met in this run. The full output is in the notebook.
 
-## Screenshots
-
-The three Spark UI screenshots still need to be captured. Run `docker compose -f docker-compose.yml -f compose.local.yml up -d` in `Exc_8`, open `solution/exercise8.ipynb` in Jupyter, and rerun the check. Before closing the kernel, save the screenshots as `ui-runs.png`, `ui-delay.png` and `ui-state.png`.
